@@ -155,5 +155,11 @@
       "images": [],
       "link": "certificates/prompt-engineering.pdf"
     }
+    {
+      "title": "Optimal Control Systems",
+      "issuer": "NPTEL",
+      "images": [],
+      "link": "certificates/optimal-control-systems.pdf"
+    }
   ]
 }
