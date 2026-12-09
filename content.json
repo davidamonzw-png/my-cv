@@ -1,0 +1,174 @@
+{
+  "name": "David Amon",
+  "location": "India",
+  "dateOfBirth": "2004-09-10",
+  "cgpa": "8.90",
+  "cvLink": "",
+  "rotatingRoles": [
+    "EEE Student",
+    "Embedded & IoT",
+    "Problem Solver",
+    "Builder"
+  ],
+  "heroText": "Electrical and Electronics Engineering student interested in embedded systems, smart energy, battery monitoring and practical engineering applications.",
+  "aboutText": "Electrical and Electronics Engineering student with practical experience in embedded systems, IoT, battery management, and electronics prototyping. Skilled in Python, C++, ESP32, and Blynk, with an interest in smart energy and intelligent electrical systems.",
+  "githubUrl": "https://github.com/davidamonzw-png",
+  "contact": [
+    {
+      "icon": "📧",
+      "text": "davidamon.zw@gmail.com",
+      "link": "mailto:davidamon.zw@gmail.com"
+    },
+    {
+      "icon": "📧",
+      "text": "dee123.zw@gmail.com",
+      "link": "mailto:dee123.zw@gmail.com"
+    },
+    {
+      "icon": "📞",
+      "text": "+263 78 439 2292",
+      "link": "tel:+263784392292"
+    },
+    {
+      "icon": "🏫",
+      "text": "Vignan's Institute of IT",
+      "link": ""
+    },
+    {
+      "icon": "💻",
+      "text": "github.com/davidamonzw-png",
+      "link": "https://github.com/davidamonzw-png"
+    },
+    {
+      "icon": "🔗",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/david-amon-eee"
+    }
+  ],
+  "profilePhoto": [
+    "images/profile.jpg",
+    "https://i.ibb.co/G4pfYSjG/david-amon-profile.jpg"
+  ],
+  "skills": [
+    "Python",
+    "C++",
+    "Embedded C / Arduino",
+    "ESP32",
+    "Arduino IDE",
+    "Blynk IoT",
+    "I²C Communication",
+    "Sensor Integration",
+    "Voltage Measurement",
+    "NTC Temperature Sensing",
+    "Battery Management Systems",
+    "Power Quality",
+    "Smart Grid Fundamentals",
+    "Git & GitHub",
+    "Vercel",
+    "Web Deployment",
+    "Google Analytics",
+    "Google Search Console"
+  ],
+  "projects": [
+    {
+      "icon": "🔋",
+      "title": "3S Li-ion Battery Management & IoT Monitoring System",
+      "description": "Monitoring platform for a three-cell series Li-ion battery pack using an ESP32, BMS protection circuit, voltage sensing, NTC temperature monitoring, LCD indicators and Blynk IoT, with local status indication and remote monitoring of battery parameters.",
+      "tags": [
+        "ESP32",
+        "BMS",
+        "Li-ion",
+        "Blynk",
+        "IoT",
+        "Embedded C"
+      ],
+      "liveLink": "",
+      "githubLink": "https://github.com/davidamonzw-png/3s-Li-ion-BMS-Monitoring"
+    },
+    {
+      "icon": "⚡",
+      "title": "Smart Load Scheduler",
+      "description": "Python-based energy-management project for scheduling electrical loads and analysing operating schedules, energy consumption and electricity costs.",
+      "tags": [
+        "Python",
+        "Energy Management",
+        "Load Scheduling"
+      ],
+      "liveLink": "",
+      "githubLink": ""
+    },
+    {
+      "icon": "⌘",
+      "title": "Electrical Engineering Python Practice",
+      "description": "Beginner-to-intermediate programs applying Python to electrical calculations, circuit analysis, signals, sensor data and engineering problem-solving.",
+      "tags": [
+        "Python",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "liveLink": "",
+      "githubLink": ""
+    }
+  ],
+  "experience": [
+    {
+      "period": "Undergraduate",
+      "title": "B.Tech in Electrical & Electronics Engineering",
+      "organisation": "Vignan's Institute of Information Technology (VIIT), India",
+      "description": "CGPA: 8.90 / 10. Interests include electrical circuits, power systems, control systems, power electronics, embedded systems and programming."
+    },
+    {
+      "period": "Ongoing",
+      "title": "Independent Engineering Projects",
+      "organisation": "Personal technical development",
+      "description": "Building practical projects in battery monitoring, embedded systems, IoT and Python-based energy applications."
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Python Essentials",
+      "issuer": "Cisco",
+      "images": [
+        "images/cert-python.png",
+        "https://i.ibb.co/99cB58LS/Python-Essentials-1-certificate-davidamon-zw-gmail-com-ba8d5de9-a7b0-432a-8ee3-65a0247c6665-1.png"
+      ],
+      "link": "https://drive.google.com/file/d/1bCW6WfkEavnsMOu6rkGYHGuSLSn_1jDI/view"
+    },
+    {
+      "title": "Siemens Virtual Work Experience",
+      "issuer": "Siemens / Springpod",
+      "images": [
+        "images/cert-siemens.png",
+        "https://i.ibb.co/W4Fc3XLB/David-Amon-siemens-virtual-work-expo-2026-05-20.png"
+      ],
+      "link": "https://drive.google.com/file/d/1wVVyTGtSCMqDerDpjfCzYMml4enFDHAt/view"
+    },
+    {
+      "title": "Smart Grid Systems",
+      "issuer": "NPTEL",
+      "images": [
+        "images/cert-smart-grid.png",
+        "https://i.ibb.co/KxBmHVYB/smart-grid-certificate.png"
+      ],
+      "link": "https://drive.google.com/file/d/1E_nxtq5EjCqQULwMrq77-5m28_Tdh67E/view"
+    },
+    {
+      "title": "Power Quality",
+      "issuer": "NPTEL",
+      "images": [
+        "images/cert-power-quality.png",
+        "https://i.ibb.co/7dMg1RRV/power-quality-certificate.png"
+      ],
+      "link": "https://drive.google.com/file/d/1HgzWUA1suEiUCllmgT0cap0hESdW8kC6/view"
+    },
+    {
+      "title": "Prompt Engineering",
+      "issuer": "FreeAcademy.AI",
+      "images": [
+        "images/cert-prompt-engineering.png",
+        "https://i.ibb.co/mFq3qD5M/Prompt-Engineering-Certificate.png"
+      ],
+      "link": "https://drive.google.com/file/d/1G2NeF14mEq2SF5Job4vJ3vfH34ng655x/view"
+    }
+  ]
+}
