@@ -93,7 +93,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
  <section class="sec" id="certificates"><div class="sh"><b>05</b><h2>Certificates</h2></div><div class="certs" id="certs"></div></section>
  <footer class="foot">DESIGNED &amp; BUILT BY DAVID AMON · ENGINEERING PORTFOLIO</footer>
 </main></div>
-<div id="lb"><button id="lbX" type="button" aria-label="Close">×</button><div id="lbT"></div><img id="lbImg" alt="Certificate"><div id="lbMsg" hidden>Preview unavailable on this connection. Use “Open in Drive” below.</div><a class="ghost" id="lbOpen" target="_blank" rel="noopener noreferrer">↗ Open in Drive</a></div>
+<div id="lb"><button id="lbX" type="button" aria-label="Close">×</button><div id="lbT"></div><img id="lbImg" alt="Certificate"><div id="lbMsg" hidden>Preview unavailable on this connection. Use “Open document” below.</div><a class="ghost" id="lbOpen" target="_blank" rel="noopener noreferrer">↗ Open document</a></div>
 <script>
 const $=id=>document.getElementById(id);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
@@ -122,9 +122,10 @@ function render(D){
   const pl=el("div","plinks"),a=lnk("","PROJECT ↗",p.liveLink),b=lnk("","SOURCE CODE ↗",p.githubLink);if(a)pl.append(a);if(b)pl.append(b);if(pl.childNodes.length)c.append(pl);$("proj-g").append(c)});
  (D.experience||[]).forEach(e=>{const c=el("article","card entry");c.append(el("div","meta",e.period),el("h3","",e.title),el("p","",e.organisation),el("p","",e.description));$("exp-g").append(c)});
  const openLb=i=>{const c=certs[i],im=$("lbImg");$("lbT").textContent=c.title+" — "+c.issuer;$("lbMsg").hidden=true;im.hidden=false;load(im,c.images,()=>{im.hidden=true;$("lbMsg").hidden=false});$("lbOpen").href=safe(c.link)||"#";$("lb").classList.add("open")};
+ const show=i=>(certs[i].images||[]).length?openLb(i):window.open(safe(certs[i].link)||"#","_blank","noopener");
  certs.forEach((c,i)=>{const k=el("article","cert"),b=el("button","thumb");b.type="button";b.setAttribute("aria-label","Preview "+c.title);
-  const im=el("img");im.alt=c.title;im.loading="lazy";load(im,c.images,()=>{im.remove();b.textContent="📄"});b.append(im);b.onclick=()=>openLb(i);
-  const row=el("div","acts"),pv=el("button","ghost","👁 PREVIEW");pv.type="button";pv.onclick=()=>openLb(i);row.append(pv);const o=lnk("ghost","↗ OPEN",c.link);if(o)row.append(o);
+  const im=el("img");im.alt=c.title;im.loading="lazy";b.append(im);load(im,c.images,()=>{im.remove();b.textContent="📄"});b.onclick=()=>show(i);
+  const row=el("div","acts"),pv=el("button","ghost","👁 PREVIEW");pv.type="button";pv.onclick=()=>show(i);row.append(pv);const o=lnk("ghost","↗ OPEN",c.link);if(o)row.append(o);
   k.append(b,el("div","iss",c.issuer),el("h3","",c.title),row);$("certs").append(k)});
  if(!certs.length)$("certs").append(el("p","empty","Certificates will appear here."));
  const roles=D.rotatingRoles&&D.rotatingRoles.length?D.rotatingRoles:["EEE Student"];let ri=0,ci=0,del=false;const re=$("role");

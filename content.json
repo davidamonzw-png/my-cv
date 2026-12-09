@@ -129,37 +129,37 @@
       "title": "Python Essentials",
       "issuer": "Cisco",
       "images": [],
-      "link": "certificates/python-essentials.pdf"
+      "link": "images/python-essentials.pdf"
     },
     {
       "title": "Siemens Virtual Work Experience",
       "issuer": "Siemens / Springpod",
       "images": [],
-      "link": "certificates/siemens-virtual-work-experience.pdf"
+      "link": "images/siemens-virtual-work-experience.pdf"
     },
     {
       "title": "Smart Grid Systems",
       "issuer": "NPTEL",
       "images": [],
-      "link": "certificates/smart-grid-systems.pdf"
+      "link": "images/smart-grid-systems.pdf"
     },
     {
       "title": "Power Quality",
       "issuer": "NPTEL",
       "images": [],
-      "link": "certificates/power-quality.pdf"
+      "link": "images/power-quality.pdf"
     },
     {
       "title": "Prompt Engineering",
       "issuer": "FreeAcademy.AI",
       "images": [],
-      "link": "certificates/prompt-engineering.pdf"
+      "link": "images/prompt-engineering.pdf"
     },
     {
       "title": "Optimal Control Systems",
       "issuer": "NPTEL",
       "images": [],
-      "link": "certificates/optimal-control-systems.pdf"
+      "link": "images/optimal-control-systems.pdf"
     }
   ]
 }
